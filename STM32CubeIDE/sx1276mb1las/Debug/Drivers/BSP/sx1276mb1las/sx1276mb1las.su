@@ -1,0 +1,15 @@
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:145:10:SX1276MB1LAS_RADIO_GetWakeUpTime	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:150:6:SX1276MB1LAS_RADIO_SetXO	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:154:6:SX1276MB1LAS_RADIO_IoInit	112	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:216:6:SX1276MB1LAS_RADIO_IoDeInit	64	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:241:6:SX1276MB1LAS_RADIO_IoIrqInit	40	static,ignoring_inline_asm
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:260:6:SX1276MB1LAS_RADIO_IRQHandler	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:265:18:SX1276MB1LAS_RADIO_GetPaSelect	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:277:6:SX1276MB1LAS_RADIO_SetAntSw	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:282:6:SX1276MB1LAS_RADIO_CheckRfFrequency	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:288:6:SX1276MB1LAS_RADIO_Reset	40	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:314:6:SX1276MB1LAS_RADIO_Bus_Init	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:319:6:SX1276MB1LAS_RADIO_Bus_deInit	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:329:10:SX1276MB1LAS_RADIO_SendRecv	24	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:339:6:SX1276MB1LAS_RADIO_ChipSelect	0	static
+C:/Users/Administration/STM32CubeIDE/workspace_1.19.0/i-cube_lrwan/STM32CubeExpansion_LRWAN_V2.1.0/Drivers/BSP/sx1276mb1las/sx1276mb1las.c:351:10:SX1276MB1LAS_RADIO_GetDio1PinState	8	static
